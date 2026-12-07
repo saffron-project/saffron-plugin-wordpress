@@ -21,6 +21,7 @@
 | `package.json`、`pnpm-lock.yaml` | 依赖与脚本锁定 | 安装、更新依赖或调整脚本时 |
 | `tsconfig.json` | TypeScript 检查配置 | 修改类型检查范围或 TS 配置时 |
 | `vite.config.ts` | 单文件插件打包配置 | 修改构建产物或依赖打入方式时 |
+| `scripts/package-plugin.mjs` | 生成可安装插件目录 | 修改安装产物布局时 |
 
 ## 工作约定
 
@@ -37,4 +38,5 @@
 - 类型检查：`pnpm check`
 - 单元测试：`pnpm test`
 - 构建：`pnpm build`；产物必须是单文件 `dist/main.js`
+- 安装产物：`pnpm package:plugin`；输出 `release/saffron-plugin-wordpress/`，只含插件清单与入口文件
 - 契约测试：`pnpm test:contract`；需要 Docker，矩阵与限制见 `e2e/README.md`
