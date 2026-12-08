@@ -10,6 +10,8 @@
 
 ```json
 { "id": "saffron.wordpress", "name": "WordPress", "version": "0.1.0", "apiVersion": 1, "type": "publish",
+  "author": "saffron-project", "description": "发布到自托管 WordPress 站点，支持草稿与公开、分类与标签、图片上传。",
+  "repository": "https://github.com/saffron-project/saffron-plugin-wordpress",
   "main": "dist/main.js",
   "contributes": {
     "publishTargets": [{ "id": "wordpress", "name": "WordPress", "mode": "api", "needsAccount": true,
